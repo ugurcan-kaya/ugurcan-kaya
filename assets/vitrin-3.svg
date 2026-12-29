@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="540" viewBox="0 0 800 540">
+<title>İşletme ve yönetim</title><style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}.label{font-size:24px;font-weight:650;fill:#f2f6ff}.body{font-size:20px;fill:#bdc8da} @keyframes light{to{stroke-dashoffset:-440}}.glint{animation:light 8s linear infinite}@media(prefers-reduced-motion:reduce){.glint{animation:none}}</style>
+<rect width="800" height="540" rx="22" fill="#0c1220"/>
+<text x="24" y="43" font-size="28" font-weight="700" fill="#c0a3ff">İşletme ve yönetim</text>
+<path d="M422 33H700" stroke="#c0a3ff" stroke-opacity=".18"/><path class="glint" d="M422 33H700" stroke="#c0a3ff" stroke-width="2" stroke-dasharray="38 402"/>
+<text x="775" y="40" text-anchor="end" font-size="18" fill="#c0a3ff">5 proje</text>
+<g transform="translate(12 64)">
+<rect x="1" y="1" width="774" height="84" rx="14" fill="#131d2d" stroke="#223048"/>
+<rect x="17" y="17" width="52" height="52" rx="14" fill="#c0a3ff" fill-opacity=".10"/>
+<path transform="translate(29 29) scale(1.16)" d="M3 4v16m4-16v16m4-16v16m6-16v16m4-16v16" fill="none" stroke="#c0a3ff" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="87" y="35" class="label">Perakende Takibi</text>
+<text x="87" y="64" class="body">Mağaza ekipleri fiyatları karşılaştırır ve stokları izler.</text></g>
+<g transform="translate(12 157)">
+<rect x="1" y="1" width="774" height="84" rx="14" fill="#131d2d" stroke="#223048"/>
+<rect x="17" y="17" width="52" height="52" rx="14" fill="#c0a3ff" fill-opacity=".10"/>
+<path transform="translate(29 29) scale(1.16)" d="M2 12a10 10 0 1 0 20 0 10 10 0 1 0-20 0M12 6v6l4 2" fill="none" stroke="#c0a3ff" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="87" y="35" class="label">Randevu Asistanı</text>
+<text x="87" y="64" class="body">Randevuları ve müşteri kayıtlarını tek ekranda toplar.</text></g>
+<g transform="translate(12 250)">
+<rect x="1" y="1" width="774" height="84" rx="14" fill="#131d2d" stroke="#223048"/>
+<rect x="17" y="17" width="52" height="52" rx="14" fill="#c0a3ff" fill-opacity=".10"/>
+<path transform="translate(29 29) scale(1.16)" d="M2 11l10-8 10 8m-17-2v12h14V9M10 21v-7h4v7" fill="none" stroke="#c0a3ff" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="87" y="35" class="label">Yalıtım Portföyü</text>
+<text x="87" y="64" class="body">Ziyaretçiler proje öncesi ve sonrasını görüp teklif ister.</text></g>
+<g transform="translate(12 343)">
+<rect x="1" y="1" width="774" height="84" rx="14" fill="#131d2d" stroke="#223048"/>
+<rect x="17" y="17" width="52" height="52" rx="14" fill="#c0a3ff" fill-opacity=".10"/>
+<path transform="translate(29 29) scale(1.16)" d="M5 21V3h14v18M2 21h20M9 8h1m4 0h1m-6 4h1m4 0h1m-5 9v-5h4v5" fill="none" stroke="#c0a3ff" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="87" y="35" class="label">Yurt Yerleştirme</text>
+<text x="87" y="64" class="body">Başvuruları sıralar ve boş kontenjanları yedeklerden doldurur.</text></g>
+<g transform="translate(12 436)">
+<rect x="1" y="1" width="774" height="84" rx="14" fill="#131d2d" stroke="#223048"/>
+<rect x="17" y="17" width="52" height="52" rx="14" fill="#c0a3ff" fill-opacity=".10"/>
+<path transform="translate(29 29) scale(1.16)" d="M12 2l9 4v5q0 7-9 11-9-4-9-11V6zM8 12l3 3 5-6" fill="none" stroke="#c0a3ff" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="87" y="35" class="label">Sohbet Moderasyonu</text>
+<text x="87" y="64" class="body">Şüpheli mesajları gerekçeleriyle birlikte ekibe iletir.</text></g></svg>
