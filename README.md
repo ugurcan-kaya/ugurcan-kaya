@@ -1,58 +1,89 @@
-<div align="center">
+<img src="https://raw.githubusercontent.com/ugurcan-kaya/ugurcan-kaya/4d938b4169056b83736e8729262667568973e609/assets/banner.svg" width="100%" alt="Uğurcan Kaya · Web, mobil ve yapay zekâ" />
 
-<img src="./assets/banner.svg" width="100%" alt="Uğurcan · Yapay zekâ modelleri kullanarak projeler geliştiriyorum" />
+<p align="center"><strong>20 proje</strong>　·　<a href="#oyun">Oyunlar</a>　·　<a href="#spor">Spor</a>　·　<a href="#isletme">İşletmeler</a>　·　<a href="#egitim">Eğitim ve teknoloji</a></p>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1400&color=8B949E&center=true&vCenter=true&width=700&lines=Fikir+%E2%86%92+Yapay+zek%C3%A2+modelleri+%E2%86%92+%C3%87al%C4%B1%C5%9Fan+%C3%BCr%C3%BCn;%C4%B0%C5%9Fletmelerin+ger%C3%A7ek+ihtiya%C3%A7lar%C4%B1+i%C3%A7in+uygulamalar" alt="" /></a>
+İstanbul’da web ve mobil uygulamalar geliştiriyorum. Bir gün canlı yayında iki yarışmacının aynı anda cevap verebildiği bir oyun, başka bir gün mağaza ekiplerinin raf fiyatlarını karşılaştırabildiği bir panel tasarlıyorum.
 
-<a href="https://x.com/canky29"><img src="https://img.shields.io/badge/X-@canky29-161b22?style=flat-square&logo=x&logoColor=white&labelColor=0d1117" /></a> <img src="https://img.shields.io/badge/Konum-İstanbul-161b22?style=flat-square&labelColor=0d1117" />
+<a name="oyun"></a>
+<img src="./assets/portfolio-1.svg" width="100%" alt="Oyunlar ve canlı yayın" />
 
-</div>
+**01　Güven Bana**  
+İki yarışmacı 3D stüdyoda ortak kasayı büyütür, sonra birbirlerine güvenip güvenmeyeceklerine karar verir.
 
-<br/>
+**02　Harf Çemberi**  
+İki oyuncu, sunucunun sorduğu soruları harf harf yanıtlar. Yayın için ayrı bir izleyici ekranı vardır.
 
-<img src="./assets/sec-hakkimda.svg" width="100%" alt="01 Hakkımda" />
+**03　Piksel Piksel**  
+Fotoğraf netleştikçe puan düşer. Oyuncular en erken doğru tahmini yapmaya çalışır.
 
-Yapay zekâ modellerini kullanarak işletmelerin gerçek ihtiyaçlarına yönelik web ve mobil projeler geliştiriyorum. Fikri, iş akışını ve kullanıcı deneyimini ben kurguluyorum; kodu Claude, Gemini ve ChatGPT gibi araçlarla birlikte yazıp test ediyor, çalışır hale getiriyorum.
+**04　Katman Show**  
+Bir sunucunun yönettiği canlı bilgi yarışmasında ikişer kişilik iki takım karşılaşır.
 
-Bugüne kadar spor kulüpleri, perakende, yurt yönetimi, randevu sistemleri ve eğitim alanlarında projeler geliştirdim. Şu an **RetailPulse** (perakende fiyat takibi) ve **RandevuAI** (randevu & CRM) üzerinde çalışıyorum.
+**05　Vampir Köylü**  
+Oyuncular odaya kodla katılır. Moderatör rolleri seçer ve geceyle gündüz arasındaki geçişleri yönetir.
 
-<img src="./assets/istatistik.svg" width="100%" alt="7 proje · 5 sektör · 2 aktif geliştirme · 3 platform" />
+<a name="spor"></a>
+<img src="./assets/portfolio-2.svg" width="100%" alt="Spor ve koçluk" />
 
-<br/>
+**06　RepBite**  
+Yapay zekâ desteğiyle antrenman ve öğün takibini bir araya getirir.
 
-<img src="./assets/sec-surec.svg" width="100%" alt="02 Çalışma Şeklim" />
+**07　Gym of Ataşehir**  
+Üyeler ders takvimini inceler, rezervasyon yapar ve dijital kulüp kartını kullanır.
 
-<img src="./assets/surec.svg" width="100%" alt="Fikir & İhtiyaç → AI ile Geliştirme → Test & Yayın" />
+**08　Let’s Club**  
+Üyeler yoga ve savunma sporları gibi derslere kaydolur, kişisel antrenman programlarını takip eder.
 
-<br/>
+**09　Koçluk & Yaşam**  
+Öğrenci ve antrenörler spor, beslenme ve sınav hazırlığını tek panelden planlar.
 
-<img src="./assets/sec-araclar.svg" width="100%" alt="03 Araçlar" />
+**10　AI Tahmin Analiz**  
+Futbol takımlarının son maçlarını, gol ortalamalarını ve eksik oyuncularını karşılaştırarak maç tahminleri üretir.
 
-<img src="./assets/araclar.svg" width="100%" alt="Yapay zekâ modelleri: Claude, ChatGPT, Gemini, DeepSeek, Qwen, Ollama, Antigravity · Teknolojiler: TypeScript, JavaScript, Next.js, React, React Native, Expo, Tailwind, Python, Flask, Supabase, PostgreSQL, SQLite, Firebase" />
+<a name="isletme"></a>
+<img src="./assets/portfolio-3.svg" width="100%" alt="İşletmeler ve operasyon" />
 
-<br/>
+**11　RetailPulse Enterprise**  
+Market ekipleri ürün fiyatlarını karşılaştırır, stokları ve bölge ekiplerinin saha çalışmalarını takip eder.
 
-<img src="./assets/sec-projeler.svg" width="100%" alt="04 Projeler" />
+**12　RandevuAI**  
+İşletmeler randevuları ve müşteri kayıtlarını yapay zekâ destekli bir panelden yönetir.
 
-<!-- PROJELER:BASLA -->
-<img src="./assets/proje-retailpulse.svg" width="100%" alt="RetailPulse Enterprise" />
+**13　Can Isolation**  
+Ziyaretçiler yalıtım çalışmalarını öncesi ve sonrası fotoğraflarıyla karşılaştırıp teklif isteyebilir.
 
-<p align="center">
-<img src="./assets/proje-randevuai.svg" width="49%" alt="RandevuAI" />
-<img src="./assets/proje-kulup.svg" width="49%" alt="Spor Kulübü &amp; Yaşam Merkezi" />
-</p>
+**14　Yurt Yerleştirme Sistemi**  
+Başvuruları kurallara göre sıralar, yerleşenleri belirler ve boşalan kontenjanları yedek listeden doldurur.
 
-<p align="center">
-<img src="./assets/proje-butik.svg" width="49%" alt="Butik Salon Üye Uygulaması" />
-<img src="./assets/proje-diffrag.svg" width="49%" alt="Local DiffRAG" />
-</p>
+**15　Kick Moderasyon**  
+Şüpheli sohbet mesajlarını işaretleme gerekçesi ve önem derecesiyle moderatörlere iletir.
 
-<p align="center">
-<img src="./assets/proje-yurt.svg" width="49%" alt="Yurt Yerleştirme Sistemi" />
-<img src="./assets/proje-kocluk.svg" width="49%" alt="Koçluk &amp; Yaşam" />
-</p>
-<!-- PROJELER:BITIR -->
+<a name="egitim"></a>
+<img src="./assets/portfolio-4.svg" width="100%" alt="Eğitim ve teknoloji" />
 
-<br/>
+**16　İngilizce Stüdyo**  
+Türkçe konuşan öğrenciler için A1’den C1’e kelime, dil bilgisi ve dinleme alıştırmaları sunar.
 
-<img src="./assets/footer.svg" width="100%" alt="" />
+**17　Local DiffRAG**  
+PDF’leri bilgisayarda karşılaştırır ve sorulara belgelerden kaynak göstererek yanıt verir.
+
+**18　IT Support Handbook**  
+Teknik destek ve sistem yönetimini adım adım anlatan Türkçe ve İngilizce bir rehber.
+
+**19　PC Durum Takip**  
+Bilgisayarın çalışma durumunu izlemek için bir takip aracı.
+
+**20　Crypto Tracker**  
+Kripto, emtia ve BIST grafiklerini farklı zaman aralıklarında gösterir. Teknik analiz sinyallerini ve hedefleri listeler.
+
+## Nasıl çalışıyorum?
+
+Önce kullanıcının yapmak istediği işi adımlara ayırıyorum. Ekranları bu sıraya göre tasarlıyor, kod yazarken ve test ederken yapay zekâ araçlarından destek alıyorum.
+
+<img src="./assets/surec.svg" width="100%" alt="Fikir, geliştirme, test ve yayın" />
+
+<img src="./assets/araclar.svg" width="100%" alt="React, Next.js, React Native, Python, Supabase, Firebase ve kullandığım yapay zekâ araçları" />
+
+<p align="center"><a href="https://x.com/canky29">X üzerinden iletişime geç ↗</a></p>
+
+<img src="https://raw.githubusercontent.com/ugurcan-kaya/ugurcan-kaya/4cd8e78bd80887448b4143cf5e3485859f1c4090/assets/footer.svg" width="100%" alt="@ugurcan-kaya · İstanbul" />
