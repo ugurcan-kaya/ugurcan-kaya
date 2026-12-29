@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/ugurcan-kaya/ugurcan-kaya/4d938b4169056b83736e8729262667568973e609/assets/banner.svg" width="100%" alt="Uğurcan Kaya · Web, mobil ve yapay zekâ" />
 
-<p align="center"><strong>20 proje</strong>　·　Web, mobil ve masaüstü uygulamaları</p>
+<img src="./assets/ozet.svg" width="100%" alt="20 proje · 4 kategori · Web, mobil ve masaüstü" />
 
 <img width="100%" src="./assets/vitrin-1.svg" alt="Oyunlar ve canlı yayın — Güven Bana, Harf Çemberi, Piksel Piksel, Takım Yarışması, Vampir Köylü" />
 
@@ -47,12 +47,6 @@
 
 </details>
 
-## Nasıl çalışıyorum?
+<img src="./assets/atolye.svg" width="100%" alt="Fikir, tasarım, kod ve test · TypeScript, React, Next.js, React Native, Python, PostgreSQL ve yapay zekâ araçları" />
 
-<img src="./assets/surec.svg" width="100%" alt="Fikir, geliştirme, test ve yayın" />
-
-<img src="./assets/araclar.svg" width="100%" alt="React, Next.js, React Native, Python, Supabase, Firebase ve kullandığım yapay zekâ araçları" />
-
-<p align="center"><a href="https://x.com/canky29">X üzerinden iletişime geç ↗</a></p>
-
-<img src="https://raw.githubusercontent.com/ugurcan-kaya/ugurcan-kaya/4cd8e78bd80887448b4143cf5e3485859f1c4090/assets/footer.svg" width="100%" alt="@ugurcan-kaya · İstanbul" />
+<a href="https://x.com/canky29"><img src="./assets/iletisim.svg" width="100%" alt="İstanbul · @ugurcan-kaya · X üzerinden iletişime geç" /></a>
