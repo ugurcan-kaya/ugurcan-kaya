@@ -1,13 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#60a5fa" stop-opacity="0"/><stop offset=".25" stop-color="#60a5fa"/><stop offset=".5" stop-color="#a78bfa"/><stop offset=".75" stop-color="#f472b6"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></linearGradient>
-    <radialGradient id="glow"><stop offset="0" stop-color="#a78bfa" stop-opacity=".25"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
-  </defs>
-  <ellipse cx="600" cy="40" rx="420" ry="70" fill="url(#glow)"/>
-  <path d="M0 40 C 200 10, 400 70, 600 40 S 1000 10, 1200 40" fill="none" stroke="url(#g)" stroke-width="2">
-    <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 40 C 200 10, 400 70, 600 40 S 1000 10, 1200 40;M0 40 C 200 70, 400 10, 600 40 S 1000 70, 1200 40;M0 40 C 200 10, 400 70, 600 40 S 1000 10, 1200 40"/>
-  </path>
-  <circle r="4" fill="#fff"><animateMotion dur="6s" repeatCount="indefinite" path="M0 40 C 200 10, 400 70, 600 40 S 1000 10, 1200 40"/></circle>
-  <text x="600" y="108" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700" fill="#f0f6fc">Sürekli öğreniyor, üretiyor ve yeni projeler geliştiriyorum.</text>
-  <text x="600" y="142" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" fill="#6e7681">📍 İstanbul   ·   𝕏 x.com/canky29</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="144" viewBox="0 0 1200 144">
+<defs>
+<linearGradient id="ink"><stop stop-color="#72ceff"/><stop offset=".5" stop-color="#b69aff"/><stop offset="1" stop-color="#ff8fce"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#7242ef" stop-opacity=".46"/><stop offset="1" stop-color="#492bce" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#9ebeff" opacity=".16"/></pattern>
+</defs>
+<style>@keyframes pass{to{stroke-dashoffset:-1200}}.wave{animation:pass 9s linear infinite}@media(prefers-reduced-motion:reduce){.wave{animation:none}}</style>
+<rect width="1200" height="144" rx="24" fill="#0b1020"/>
+<rect width="1200" height="144" rx="24" fill="url(#grid)"/>
+<g stroke="url(#ink)" fill="none"><path d="M0 86 Q170 -40 340 100 T680 100 T1020 100 T1360 100" opacity=".19"/><path d="M0 91 Q170 -24 340 100 T680 100 T1020 100 T1360 100" opacity=".19"/><path d="M0 96 Q170 -8 340 100 T680 100 T1020 100 T1360 100" opacity=".19"/><path d="M0 101 Q170 8 340 100 T680 100 T1020 100 T1360 100" opacity=".19"/><path d="M0 106 Q170 24 340 100 T680 100 T1020 100 T1360 100" opacity=".19"/><path d="M0 111 Q170 40 340 100 T680 100 T1020 100 T1360 100" opacity=".19"/><path d="M0 116 Q170 56 340 100 T680 100 T1020 100 T1360 100" opacity=".19"/><path d="M0 121 Q170 72 340 100 T680 100 T1020 100 T1360 100" opacity=".19"/><path d="M0 126 Q170 88 340 100 T680 100 T1020 100 T1360 100" opacity=".19"/>
+<path class="wave" d="M0 106 Q170 24 340 100 T680 100 T1020 100 T1360 100" stroke-width="3" stroke-dasharray="100 500"/></g>
+<text x="600" y="58" text-anchor="middle" font-family="monospace" font-size="26" fill="#dce4ff">@ugurcan-kaya  ·  İstanbul</text></svg>
