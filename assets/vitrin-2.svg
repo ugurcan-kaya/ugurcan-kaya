@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="540" viewBox="0 0 800 540">
+<title>Spor ve koçluk</title><style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}.label{font-size:24px;font-weight:650;fill:#f2f6ff}.body{font-size:20px;fill:#bdc8da} @keyframes light{to{stroke-dashoffset:-440}}.glint{animation:light 8s linear infinite}@media(prefers-reduced-motion:reduce){.glint{animation:none}}</style>
+<rect width="800" height="540" rx="22" fill="#0c1220"/>
+<text x="24" y="43" font-size="28" font-weight="700" fill="#69e3c5">Spor ve koçluk</text>
+<path d="M422 33H700" stroke="#69e3c5" stroke-opacity=".18"/><path class="glint" d="M422 33H700" stroke="#69e3c5" stroke-width="2" stroke-dasharray="38 402"/>
+<text x="775" y="40" text-anchor="end" font-size="18" fill="#69e3c5">5 proje</text>
+<g transform="translate(12 64)">
+<rect x="1" y="1" width="774" height="84" rx="14" fill="#131d2d" stroke="#223048"/>
+<rect x="17" y="17" width="52" height="52" rx="14" fill="#69e3c5" fill-opacity=".10"/>
+<path transform="translate(29 29) scale(1.16)" d="M2 12h5l3-8 4 16 3-8h5" fill="none" stroke="#69e3c5" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="87" y="35" class="label">RepBite</text>
+<text x="87" y="64" class="body">Antrenmanları ve öğünleri yapay zekâ desteğiyle takip eder.</text></g>
+<g transform="translate(12 157)">
+<rect x="1" y="1" width="774" height="84" rx="14" fill="#131d2d" stroke="#223048"/>
+<rect x="17" y="17" width="52" height="52" rx="14" fill="#69e3c5" fill-opacity=".10"/>
+<path transform="translate(29 29) scale(1.16)" d="M3 5h18v16H3zM3 10h18M8 3v4m8-4v4m-8 8 3 3 5-5" fill="none" stroke="#69e3c5" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="87" y="35" class="label">Ders Rezervasyonu</text>
+<text x="87" y="64" class="body">Üyeler ders seçer, yer ayırır ve dijital kartını kullanır.</text></g>
+<g transform="translate(12 250)">
+<rect x="1" y="1" width="774" height="84" rx="14" fill="#131d2d" stroke="#223048"/>
+<rect x="17" y="17" width="52" height="52" rx="14" fill="#69e3c5" fill-opacity=".10"/>
+<path transform="translate(29 29) scale(1.16)" d="M3 4h18v16H3zM6 16q3-4 6 0M9 8a2 2 0 1 0 .1 0M15 10h3m-3 4h3" fill="none" stroke="#69e3c5" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="87" y="35" class="label">Kulüp Üye Paneli</text>
+<text x="87" y="64" class="body">Üyeler ders takvimini ve kişisel programlarını görür.</text></g>
+<g transform="translate(12 343)">
+<rect x="1" y="1" width="774" height="84" rx="14" fill="#131d2d" stroke="#223048"/>
+<rect x="17" y="17" width="52" height="52" rx="14" fill="#69e3c5" fill-opacity=".10"/>
+<path transform="translate(29 29) scale(1.16)" d="M3 5q4-2 9 1 5-3 9-1v15q-4-2-9 1-5-3-9-1zM12 6v15" fill="none" stroke="#69e3c5" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="87" y="35" class="label">Koçluk ve Yaşam</text>
+<text x="87" y="64" class="body">Öğrenciler ders, beslenme ve spor planlarını birlikte izler.</text></g>
+<g transform="translate(12 436)">
+<rect x="1" y="1" width="774" height="84" rx="14" fill="#131d2d" stroke="#223048"/>
+<rect x="17" y="17" width="52" height="52" rx="14" fill="#69e3c5" fill-opacity=".10"/>
+<path transform="translate(29 29) scale(1.16)" d="M3 20V4m0 16h18M8 16v-4m6 4V6m6 10V9" fill="none" stroke="#69e3c5" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="87" y="35" class="label">Futbol Analizi</text>
+<text x="87" y="64" class="body">Maç öncesi takım formunu ve gol ortalamalarını karşılaştırır.</text></g></svg>
