@@ -1,84 +1,53 @@
 <img src="https://raw.githubusercontent.com/ugurcan-kaya/ugurcan-kaya/4d938b4169056b83736e8729262667568973e609/assets/banner.svg" width="100%" alt="Uğurcan Kaya · Web, mobil ve yapay zekâ" />
 
-<p align="center"><strong>20 proje</strong>　·　<a href="#oyun">Oyunlar</a>　·　<a href="#spor">Spor</a>　·　<a href="#isletme">İşletmeler</a>　·　<a href="#egitim">Eğitim ve teknoloji</a></p>
+<p align="center"><strong>20 proje</strong>　·　Web, mobil ve masaüstü uygulamaları</p>
 
-İstanbul’da web ve mobil uygulamalar geliştiriyorum. Bir gün canlı yayında iki yarışmacının aynı anda cevap verebildiği bir oyun, başka bir gün mağaza ekiplerinin raf fiyatlarını karşılaştırabildiği bir panel tasarlıyorum.
+<img width="100%" src="./assets/vitrin-1.svg" alt="Oyunlar ve canlı yayın — Güven Bana, Harf Çemberi, Piksel Piksel, Takım Yarışması, Vampir Köylü" />
 
-<a name="oyun"></a>
-<img src="./assets/portfolio-1.svg" width="100%" alt="Oyunlar ve canlı yayın" />
+<img width="100%" src="./assets/vitrin-2.svg" alt="Spor ve koçluk — RepBite, Ders Rezervasyonu, Kulüp Üye Paneli, Koçluk ve Yaşam, Futbol Analizi" />
 
-**01　Güven Bana**  
-İki yarışmacı 3D stüdyoda ortak kasayı büyütür, sonra birbirlerine güvenip güvenmeyeceklerine karar verir.
+<img width="100%" src="./assets/vitrin-3.svg" alt="İşletme ve yönetim — Perakende Takibi, Randevu Asistanı, Yalıtım Portföyü, Yurt Yerleştirme, Sohbet Moderasyonu" />
 
-**02　Harf Çemberi**  
-İki oyuncu, sunucunun sorduğu soruları harf harf yanıtlar. Yayın için ayrı bir izleyici ekranı vardır.
+<img width="100%" src="./assets/vitrin-4.svg" alt="Eğitim ve teknoloji — İngilizce Stüdyo, Local DiffRAG, Teknik Destek Rehberi, Bilgisayar Durumu, Piyasa Takibi" />
 
-**03　Piksel Piksel**  
-Fotoğraf netleştikçe puan düşer. Oyuncular en erken doğru tahmini yapmaya çalışır.
+<details>
+<summary>Projeleri metin olarak oku</summary>
 
-**04　Katman Show**  
-Bir sunucunun yönettiği canlı bilgi yarışmasında ikişer kişilik iki takım karşılaşır.
+### Oyunlar ve canlı yayın
 
-**05　Vampir Köylü**  
-Oyuncular odaya kodla katılır. Moderatör rolleri seçer ve geceyle gündüz arasındaki geçişleri yönetir.
+- **Güven Bana** — İki yarışmacı ortak kasayı büyütür. Finalde güven sınanır.
+- **Harf Çemberi** — İki oyuncu, her harf için bir soruyu yanıtlar.
+- **Piksel Piksel** — Fotoğraf netleştikçe doğru tahminin puanı düşer.
+- **Takım Yarışması** — İkişer kişilik iki takım canlı yayında bilgi yarışına girer.
+- **Vampir Köylü** — Oyuncular gizli rolleri çözmeye çalışır, moderatör turu yönetir.
 
-<a name="spor"></a>
-<img src="./assets/portfolio-2.svg" width="100%" alt="Spor ve koçluk" />
+### Spor ve koçluk
 
-**06　RepBite**  
-Yapay zekâ desteğiyle antrenman ve öğün takibini bir araya getirir.
+- **RepBite** — Antrenmanları ve öğünleri yapay zekâ desteğiyle takip eder.
+- **Ders Rezervasyonu** — Üyeler ders seçer, yer ayırır ve dijital kartını kullanır.
+- **Kulüp Üye Paneli** — Üyeler ders takvimini ve kişisel programlarını görür.
+- **Koçluk ve Yaşam** — Öğrenciler ders, beslenme ve spor planlarını birlikte izler.
+- **Futbol Analizi** — Maç öncesi takım formunu ve gol ortalamalarını karşılaştırır.
 
-**07　Gym of Ataşehir**  
-Üyeler ders takvimini inceler, rezervasyon yapar ve dijital kulüp kartını kullanır.
+### İşletme ve yönetim
 
-**08　Let’s Club**  
-Üyeler yoga ve savunma sporları gibi derslere kaydolur, kişisel antrenman programlarını takip eder.
+- **Perakende Takibi** — Mağaza ekipleri fiyatları karşılaştırır ve stokları izler.
+- **Randevu Asistanı** — Randevuları ve müşteri kayıtlarını tek ekranda toplar.
+- **Yalıtım Portföyü** — Ziyaretçiler proje öncesi ve sonrasını görüp teklif ister.
+- **Yurt Yerleştirme** — Başvuruları sıralar ve boş kontenjanları yedeklerden doldurur.
+- **Sohbet Moderasyonu** — Şüpheli mesajları gerekçeleriyle birlikte ekibe iletir.
 
-**09　Koçluk & Yaşam**  
-Öğrenci ve antrenörler spor, beslenme ve sınav hazırlığını tek panelden planlar.
+### Eğitim ve teknoloji
 
-**10　AI Tahmin Analiz**  
-Futbol takımlarının son maçlarını, gol ortalamalarını ve eksik oyuncularını karşılaştırarak maç tahminleri üretir.
+- **İngilizce Stüdyo** — Kelime, dil bilgisi ve dinleme alıştırmaları sunar.
+- **Local DiffRAG** — PDF’leri cihazda karşılaştırır ve yanıtın kaynağını gösterir.
+- **Teknik Destek Rehberi** — Sistem yönetimini Türkçe ve İngilizce örneklerle anlatır.
+- **Bilgisayar Durumu** — Bilgisayarın çalışma durumunu izlemeyi sağlar.
+- **Piyasa Takibi** — Kripto, emtia ve hisse grafiklerini farklı aralıklarla gösterir.
 
-<a name="isletme"></a>
-<img src="./assets/portfolio-3.svg" width="100%" alt="İşletmeler ve operasyon" />
-
-**11　RetailPulse Enterprise**  
-Market ekipleri ürün fiyatlarını karşılaştırır, stokları ve bölge ekiplerinin saha çalışmalarını takip eder.
-
-**12　RandevuAI**  
-İşletmeler randevuları ve müşteri kayıtlarını yapay zekâ destekli bir panelden yönetir.
-
-**13　Can Isolation**  
-Ziyaretçiler yalıtım çalışmalarını öncesi ve sonrası fotoğraflarıyla karşılaştırıp teklif isteyebilir.
-
-**14　Yurt Yerleştirme Sistemi**  
-Başvuruları kurallara göre sıralar, yerleşenleri belirler ve boşalan kontenjanları yedek listeden doldurur.
-
-**15　Kick Moderasyon**  
-Şüpheli sohbet mesajlarını işaretleme gerekçesi ve önem derecesiyle moderatörlere iletir.
-
-<a name="egitim"></a>
-<img src="./assets/portfolio-4.svg" width="100%" alt="Eğitim ve teknoloji" />
-
-**16　İngilizce Stüdyo**  
-Türkçe konuşan öğrenciler için A1’den C1’e kelime, dil bilgisi ve dinleme alıştırmaları sunar.
-
-**17　Local DiffRAG**  
-PDF’leri bilgisayarda karşılaştırır ve sorulara belgelerden kaynak göstererek yanıt verir.
-
-**18　IT Support Handbook**  
-Teknik destek ve sistem yönetimini adım adım anlatan Türkçe ve İngilizce bir rehber.
-
-**19　PC Durum Takip**  
-Bilgisayarın çalışma durumunu izlemek için bir takip aracı.
-
-**20　Crypto Tracker**  
-Kripto, emtia ve BIST grafiklerini farklı zaman aralıklarında gösterir. Teknik analiz sinyallerini ve hedefleri listeler.
+</details>
 
 ## Nasıl çalışıyorum?
-
-Önce kullanıcının yapmak istediği işi adımlara ayırıyorum. Ekranları bu sıraya göre tasarlıyor, kod yazarken ve test ederken yapay zekâ araçlarından destek alıyorum.
 
 <img src="./assets/surec.svg" width="100%" alt="Fikir, geliştirme, test ve yayın" />
 
