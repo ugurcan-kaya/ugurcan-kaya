@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="130" viewBox="0 0 1080 130"><title>Oyunlar ve canlı yayın</title><defs>
+<linearGradient id="ink"><stop stop-color="#72ceff"/><stop offset=".5" stop-color="#b69aff"/><stop offset="1" stop-color="#ff8fce"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#7242ef" stop-opacity=".46"/><stop offset="1" stop-color="#492bce" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#9ebeff" opacity=".16"/></pattern>
+</defs>
+<style>@keyframes move{to{stroke-dashoffset:-360}}@keyframes lift{50%{transform:translateY(-5px)}}.flow{animation:move 8s linear infinite}.icon{animation:lift 4s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.flow,.icon{animation:none}}</style>
+<rect width="1080" height="130" fill="#0b1121" rx="22"/><rect width="1080" height="130" fill="url(#grid)" rx="22"/>
+<g transform="translate(20 13) scale(.82)" stroke="#8ccaff" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path class="icon" d="M29 65h26m-13-13v26m32-20h1m12 14h1M33 37h54q12 0 16 15l8 34q0 16-14 10L81 83H39L23 96Q9 102 9 86l8-34q4-15 16-15Z"/></g>
+<text x="145" y="80" fill="#eef4ff" font-family="Arial,sans-serif" font-size="43" font-weight="bold">Oyunlar ve canlı yayın</text>
+<g fill="none" stroke="#8ccaff"><path opacity=".25" d="M735 40q55 -55 110 0t110 0t125 0"/><path opacity=".25" d="M735 47q55 -43 110 0t110 0t125 0"/><path opacity=".25" d="M735 54q55 -31 110 0t110 0t125 0"/><path opacity=".25" d="M735 61q55 -19 110 0t110 0t125 0"/><path opacity=".25" d="M735 68q55 -7 110 0t110 0t125 0"/><path opacity=".25" d="M735 75q55 5 110 0t110 0t125 0"/><path opacity=".25" d="M735 82q55 17 110 0t110 0t125 0"/><path opacity=".25" d="M735 89q55 29 110 0t110 0t125 0"/><path class="flow" stroke-width="4" stroke-dasharray="46 134" d="M735 68q55 -26 110 0t110 0t125 0"/></g></svg>
