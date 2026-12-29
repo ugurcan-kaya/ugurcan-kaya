@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="540" viewBox="0 0 800 540">
+<title>Oyunlar ve canlı yayın</title><style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}.label{font-size:24px;font-weight:650;fill:#f2f6ff}.body{font-size:20px;fill:#bdc8da} @keyframes light{to{stroke-dashoffset:-440}}.glint{animation:light 8s linear infinite}@media(prefers-reduced-motion:reduce){.glint{animation:none}}</style>
+<rect width="800" height="540" rx="22" fill="#0c1220"/>
+<text x="24" y="43" font-size="28" font-weight="700" fill="#89caff">Oyunlar ve canlı yayın</text>
+<path d="M422 33H700" stroke="#89caff" stroke-opacity=".18"/><path class="glint" d="M422 33H700" stroke="#89caff" stroke-width="2" stroke-dasharray="38 402"/>
+<text x="775" y="40" text-anchor="end" font-size="18" fill="#89caff">5 proje</text>
+<g transform="translate(12 64)">
+<rect x="1" y="1" width="774" height="84" rx="14" fill="#131d2d" stroke="#223048"/>
+<rect x="17" y="17" width="52" height="52" rx="14" fill="#89caff" fill-opacity=".10"/>
+<path transform="translate(29 29) scale(1.16)" d="M4 5h16v14H4z M8 5v14m8-14v14M8 12h8" fill="none" stroke="#89caff" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="87" y="35" class="label">Güven Bana</text>
+<text x="87" y="64" class="body">İki yarışmacı ortak kasayı büyütür. Finalde güven sınanır.</text></g>
+<g transform="translate(12 157)">
+<rect x="1" y="1" width="774" height="84" rx="14" fill="#131d2d" stroke="#223048"/>
+<rect x="17" y="17" width="52" height="52" rx="14" fill="#89caff" fill-opacity=".10"/>
+<path transform="translate(29 29) scale(1.16)" d="M2 12a10 10 0 1 0 20 0 10 10 0 1 0-20 0M8 16l4-9 4 9m-6-3h4" fill="none" stroke="#89caff" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="87" y="35" class="label">Harf Çemberi</text>
+<text x="87" y="64" class="body">İki oyuncu, her harf için bir soruyu yanıtlar.</text></g>
+<g transform="translate(12 250)">
+<rect x="1" y="1" width="774" height="84" rx="14" fill="#131d2d" stroke="#223048"/>
+<rect x="17" y="17" width="52" height="52" rx="14" fill="#89caff" fill-opacity=".10"/>
+<path transform="translate(29 29) scale(1.16)" d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zm4 4h3v3h-3z" fill="none" stroke="#89caff" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="87" y="35" class="label">Piksel Piksel</text>
+<text x="87" y="64" class="body">Fotoğraf netleştikçe doğru tahminin puanı düşer.</text></g>
+<g transform="translate(12 343)">
+<rect x="1" y="1" width="774" height="84" rx="14" fill="#131d2d" stroke="#223048"/>
+<rect x="17" y="17" width="52" height="52" rx="14" fill="#89caff" fill-opacity=".10"/>
+<path transform="translate(29 29) scale(1.16)" d="M6 3h12v5a6 6 0 0 1-12 0zM6 5H2q0 6 5 6m11-6h4q0 6-5 6m-5 3v6m-5 1h10" fill="none" stroke="#89caff" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="87" y="35" class="label">Takım Yarışması</text>
+<text x="87" y="64" class="body">İkişer kişilik iki takım canlı yayında bilgi yarışına girer.</text></g>
+<g transform="translate(12 436)">
+<rect x="1" y="1" width="774" height="84" rx="14" fill="#131d2d" stroke="#223048"/>
+<rect x="17" y="17" width="52" height="52" rx="14" fill="#89caff" fill-opacity=".10"/>
+<path transform="translate(29 29) scale(1.16)" d="M20 15A9 9 0 0 1 9 3a9.5 9.5 0 1 0 11 12M17 3v6m-3-3h6" fill="none" stroke="#89caff" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="87" y="35" class="label">Vampir Köylü</text>
+<text x="87" y="64" class="body">Oyuncular gizli rolleri çözmeye çalışır, moderatör turu yönetir.</text></g></svg>
